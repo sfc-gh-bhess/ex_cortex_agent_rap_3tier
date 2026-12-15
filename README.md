@@ -1,4 +1,4 @@
-# Cortex Agents with Row Access Policies - 3-Tier Architecture
+# Cortex Agents with Row Access Policies - 3-Tier Architecture 
 
 ## Overview
 
